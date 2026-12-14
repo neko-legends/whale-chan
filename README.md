@@ -21,10 +21,8 @@ An unofficial DeepSeek-inspired chibi avatar by **Neko Legends / [@softpoo](http
 - `Whale-chan.glb` — 標準 glTF 2.0（53ボーン・48ブレンドシェイプ・7種類のサンプルモーション同梱）。Blender / Three.js / Godot 向け。
 - `Whale-chan.fbx` — テクスチャ埋め込み済みバイナリ FBX（ボーン・ブレンドシェイプ・アニメーション同梱）。Unity / Unreal / Maya / Blender 向け。
 
-## Permissions
+## License
 
-The original 3D modeling, rigging and texture contributions by Neko Legends / @softpoo are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). You may share and adapt those contributions, including commercially. Give credit, link the license, retain applicable notices and indicate changes. No endorsement is implied.
+Our original 3D modeling, rigging, animation, and texture contributions by **Neko Legends / [@softpoo](https://x.com/softpoo)** are dedicated to the public domain under [**CC0 1.0 Universal**](./LICENSE) — use, modify, and share freely with no strings attached. Credit to **Neko Legends / @softpoo** is always appreciated, never required.
 
-Suggested credit: “Whale-chan — 3D model by Neko Legends / @softpoo, CC BY 4.0.”
-
-This license covers only rights we hold. The underlying illustration, character design, names and trademarks are not licensed by us. This is a staging copy: distribution of the complete avatar is pending verification of the original illustrator’s credit and permissions.
+*Note: This is an unofficial fan-made avatar not affiliated with or endorsed by DeepSeek. Our CC0 1.0 dedication covers only the rights we hold; any underlying third-party character designs, names, or trademarks remain with their respective owners.*
