@@ -4,7 +4,7 @@
 
 An unofficial DeepSeek-inspired chibi avatar by **Neko Legends / [@softpoo](https://x.com/softpoo)**. Made in Neko Studio. Not affiliated with or endorsed by DeepSeek.
 
-> 🎬 **Showcase Post on X:** *(coming soon — link to [@softpoo](https://x.com/softpoo)'s post)*
+> 🎬 **Watch the showcase on X:** [https://x.com/softpoo/status/2132416548908478837](https://x.com/softpoo/status/2132416548908478837)
 
 **English** — Includes three self-contained formats with embedded textures, rig, and facial blendshapes:
 - `Whale-chan.vrm` — VRM 1.0 avatar with MToon materials, expressions (`happy`, `blinkLeft`, `laugh`), and lip-sync (`aa`, `ih`, `ou`, `ee`, `oh`).
