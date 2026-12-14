@@ -1,6 +1,10 @@
+![Whale-chan · 小鲸鱼 · クジラちゃん](./Whale-Chan-Cover.webp)
+
 # Whale-chan · 小鲸鱼 · クジラちゃん
 
-An unofficial DeepSeek-inspired chibi avatar by Neko Legends / @softpoo. Made in Neko Studio. Not affiliated with or endorsed by DeepSeek.
+An unofficial DeepSeek-inspired chibi avatar by **Neko Legends / [@softpoo](https://x.com/softpoo)**. Made in Neko Studio. Not affiliated with or endorsed by DeepSeek.
+
+> 🎬 **Showcase Post on X:** *(coming soon — link to [@softpoo](https://x.com/softpoo)'s post)*
 
 **English** — Includes three self-contained formats with embedded textures, rig, and facial blendshapes:
 - `Whale-chan.vrm` — VRM 1.0 avatar with MToon materials, expressions (`happy`, `blinkLeft`, `laugh`), and lip-sync (`aa`, `ih`, `ou`, `ee`, `oh`).
